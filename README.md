@@ -171,17 +171,18 @@ this is an img of the MongoDBCompass after Running the Kafka and Spark Streaming
 
 ## Team :
 
-- [Khattabi Idriss](https://github.com/drisskhattabi6) 
-- [Boufarhi Ayman](https://github.com/aymanboufarhi) 
-- [Abdelali IBN TABET](https://github.com/abd-ibn)
+1. Sakshi
+2. Ravi
+3. Bablu
+4. Anushree
 
 ## Supervised By : 
 
-- Prof. **Yasyn El Yusufi**
+- Prof. **Shyam Sir**
 
 ---
 
-Abdelmalek Essaadi University - Faculty of Sciences and Technology of Tangier
+NIELIT, Ajmer
 
 - Master: Artificial Intelligence and Data Science
 - Module: Big Data
